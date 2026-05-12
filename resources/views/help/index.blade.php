@@ -56,27 +56,27 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
                     <div>
                         <p class="text-gray-500">Nama</p>
-                        <p class="font-medium text-gray-900">[Nama Anda]</p>
+                        <p class="font-medium text-gray-900">Reza Arya Wijaya</p>
                     </div>
                     <div>
                         <p class="text-gray-500">NIM</p>
-                        <p class="font-medium text-gray-900">[NIM Anda]</p>
+                        <p class="font-medium text-gray-900">2241720252</p>
                     </div>
                     <div>
                         <p class="text-gray-500">Kelas</p>
-                        <p class="font-medium text-gray-900">[Kelas Anda]</p>
+                        <p class="font-medium text-gray-900">TI-4E</p>
                     </div>
                     <div>
                         <p class="text-gray-500">Alamat</p>
-                        <p class="font-medium text-gray-900">[Alamat Anda]</p>
+                        <p class="font-medium text-gray-900">Jl. Jengkol No.6</p>
                     </div>
                     <div>
                         <p class="text-gray-500">Nomor Telepon</p>
-                        <p class="font-medium text-gray-900">[Nomor Telepon Anda]</p>
+                        <p class="font-medium text-gray-900">081372761123</p>
                     </div>
                     <div>
                         <p class="text-gray-500">Email</p>
-                        <p class="font-medium text-gray-900">[Email Anda]</p>
+                        <p class="font-medium text-gray-900">wijayarezaarya23@gmail.com</p>
                     </div>
                 </div>
             </div>
