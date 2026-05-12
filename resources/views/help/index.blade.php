@@ -76,7 +76,7 @@
                     </div>
                     <div>
                         <p class="text-gray-500">Email</p>
-                        <p class="font-medium text-gray-900">wijayarezaarya23@gmail.com</p>
+                        <p class="font-medium text-gray-900">wijayarezaarya@gmail.com</p>
                     </div>
                 </div>
             </div>
